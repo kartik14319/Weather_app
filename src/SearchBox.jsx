@@ -9,7 +9,7 @@ export default function SearchBox({updateInfo}) {
 
 
   const API_URL = "https://api.weatherapi.com/v1/current.json";
-  const API_KEY = "f21e9afeb67849ef8f6153505250909"; 
+  const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 
 
     let getWeatherInfo = async() => {
